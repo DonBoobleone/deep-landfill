@@ -93,6 +93,8 @@ else
   tile.map_color = {49, 48, 45}
 end
 
+local cost_mult = settings.startup["landfill-cost-multiplier"].value
+
 data:extend(
 {
   item,
@@ -108,10 +110,10 @@ data:extend(
     order = item.order,
     ingredients =
     {
-      {type = "item", name = "landfill", amount = 100},
-      {type = "item", name = "refined-concrete", amount = 20},
-      {type = "item", name = "steel-plate", amount = 8},
-      {type = "item", name = "iron-stick", amount = 24}
+      {type = "item", name = "landfill", amount = 25 * cost_mult},
+      {type = "item", name = "refined-concrete", amount = 5 * cost_mult},
+      {type = "item", name = "steel-plate", amount = 2 * cost_mult},
+      {type = "item", name = "iron-stick", amount = 6 * cost_mult}
     },
     results = {{type = "item", name = "deep-landfill", amount = 1}}
   },

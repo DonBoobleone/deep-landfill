@@ -8,6 +8,8 @@ Vanilla **landfill** can no longer fill deep water. Craft **deep-landfill** for 
 
 Very expensive, so it is not just landfill with extra steps.
 
+Startup setting **landfill-cost-multiplier** (integer 1–10, default 4): scales every ingredient proportionally (base unit at 1 is 25 landfill, 5 refined concrete, 2 steel plate, 6 iron stick).
+
 ## Compatibility
 
 - **Base 2.1**
