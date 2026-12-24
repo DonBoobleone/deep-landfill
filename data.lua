@@ -36,6 +36,7 @@ item.icons =
 }
 item.subgroup = "landfill"
 item.order = "a[deep-landfill]"
+item.weight = 20 * kg -- 50 per rocket (1000 kg / 20 kg)
 item.place_as_tile = table.deepcopy(landfill_item.place_as_tile)
 item.place_as_tile.result = "deep-landfill"
 -- tile_condition is rewritten in data-final-fixes so Space Age / Alien Biomes extras exist.

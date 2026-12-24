@@ -3,6 +3,8 @@ Version: 0.1.2
 Date: 24. 12. 2026
   Features:
     - Added startup setting landfill-cost-multiplier (integer 1-10, default 4 = current recipe cost).
+  Balancing:
+    - Set item weight to 20 kg (rocket capacity 50, matching foundation).
 
 ---------------------------------------------------------------------------------------------------
 Version: 0.1.1
